@@ -47,9 +47,9 @@ I'm an Information Technology student at **Hanoi Open University** (2023–2027)
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake.svg" alt="Animated snake crossing my GitHub contribution grid" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake.svg?v=2">
+    <img src="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake.svg?v=2" alt="Animated snake crossing my GitHub contribution grid" width="100%">
   </picture>
 </div>
 
