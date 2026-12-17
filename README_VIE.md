@@ -47,9 +47,9 @@ Mình là sinh viên **Công nghệ thông tin tại Đại học Mở Hà Nội
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake.svg?v=2">
-    <img src="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake.svg?v=2" alt="Rắn chuyển động trên biểu đồ đóng góp GitHub" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake-neon-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake-neon.svg">
+    <img src="https://raw.githubusercontent.com/blueMonkey23/blueMonkey23/output/github-snake-neon.svg" alt="Rắn chuyển động trên biểu đồ đóng góp GitHub" width="100%">
   </picture>
 </div>
 
