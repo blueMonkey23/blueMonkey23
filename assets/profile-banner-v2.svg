@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Trần Trọng Chiến — backend and full-stack developer</title>
+  <desc id="desc">A colorful violet, pink and cyan developer banner.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b132b"/>
+      <stop offset=".54" stop-color="#25134b"/>
+      <stop offset="1" stop-color="#102b46"/>
+    </linearGradient>
+    <linearGradient id="highlight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5fa2"/>
+      <stop offset=".48" stop-color="#a879ff"/>
+      <stop offset="1" stop-color="#59e2ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ad5dff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#ad5dff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a9a7df" stroke-opacity=".10"/>
+    </pattern>
+    <clipPath id="rounded"><rect width="1200" height="300" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect width="1200" height="300" fill="url(#background)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <circle cx="990" cy="145" r="260" fill="url(#glow)"/>
+    <path d="M0 296H1200" stroke="url(#highlight)" stroke-width="8"/>
+    <path d="M753 0l-90 300M819 0l-90 300" stroke="#8c8dff" stroke-opacity=".13" stroke-width="2"/>
+
+    <rect x="62" y="40" width="194" height="32" rx="16" fill="#ff5fa2" fill-opacity=".17" stroke="#ff5fa2" stroke-opacity=".65"/>
+    <circle cx="80" cy="56" r="5" fill="#ff5fa2"/>
+    <text x="95" y="62" fill="#ffc3df" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2">HELLO, WORLD!</text>
+    <text x="58" y="148" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="1">TRẦN TRỌNG CHIẾN</text>
+    <rect x="62" y="168" width="515" height="5" rx="2.5" fill="url(#highlight)"/>
+    <text x="62" y="211" fill="#d7d5ff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600">Backend developer · Full-stack builder</text>
+    <text x="62" y="253" fill="#85e8fb" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">HANOI  /  OPEN SOURCE  /  BUILDING FOR IMPACT</text>
+
+    <g transform="translate(951 150)">
+      <circle r="111" fill="#181843" stroke="#c178ff" stroke-opacity=".58" stroke-width="2"/>
+      <circle r="85" fill="none" stroke="#59e2ff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="8 9"/>
+      <circle r="58" fill="#18294c" stroke="#ff79b8" stroke-width="3"/>
+      <path d="M-26 -18l-23 18 23 18M26 -18L49 0 26 18M9 -34L-8 34" fill="none" stroke="url(#highlight)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="-105" cy="-46" r="7" fill="#ff5fa2"/>
+      <circle cx="100" cy="-50" r="7" fill="#59e2ff"/>
+      <circle cx="65" cy="92" r="7" fill="#ffd166"/>
+    </g>
+  </g>
+</svg>

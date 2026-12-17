@@ -18,8 +18,8 @@ jobs:
         with:
           github_user_name: blueMonkey23
           outputs: |
-            dist/github-snake.svg?palette=github-light
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#FF5FA2&color_dots=#F5F7FF,#D8CBFF,#B49AFF,#8E78F4,#5B5BD6
+            dist/github-snake-dark.svg?color_snake=#59E2FF&color_dots=#161B34,#3B2C73,#6D3EB5,#A879FF,#FF5FA2
 
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v3.1.0
